@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("../ImagenesChorifly/Gradiente etéreo en tonos pastel.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Quicksand", sans-serif;
+    color: #34445f;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 35px 0;
+}
+
+.botonVolver {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 10;
+}
+
+.botonVolver a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #435779;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(55, 72, 110, 0.12);
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.botonVolver a:hover {
+    background-color: #e9edff;
+    transform: scale(1.06);
+}
+
+.iconoVolver {
+    font-size: 27px;
+}
+
+.contenedorRegistro {
+    width: 560px;
+    margin: 15px auto;
+    padding: 35px 42px;
+    background-color: #ffffff;
+    border: 1px solid #e1e7f1;
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(64, 78, 119, 0.15);
+    
+}
+.contenedorRegistro,
+#formularioRegistro input,
+#formularioRegistro select,
+#registrarse {
+    box-sizing: border-box;
+}
+.contenedorRegistro h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: #354d7c;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.contenedorRegistro > p {
+    margin: 0 0 25px;
+    text-align: center;
+    color: #7a879e;
+    font-size: 15px;
+}
+
+#formularioRegistro {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#formularioRegistro label {
+    margin-top: 9px;
+    color: #465774;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#formularioRegistro input,
+#formularioRegistro select {
+    width: 100%;
+    height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #d6deec;
+    border-radius: 9px;
+    background-color: #f9faff;
+    color: #34445f;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#formularioRegistro input:focus,
+#formularioRegistro select:focus {
+    border-color: #879ce0;
+    box-shadow: 0 0 0 3px rgba(135, 156, 224, 0.16);
+}
+
+#registrarse {
+    width: 100%;
+    height: 48px;
+    margin-top: 23px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(100deg, #657fda, #8c75d4);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+#registrarse:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+#registrarse:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+}
+
+#formularioRegistro #mensajeRegistro {
+    margin: 12px 0 0;
+    color: #536582;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}

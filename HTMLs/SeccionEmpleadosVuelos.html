@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CCSs/estilosVuelosEmpleado.css">
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+     
+    <title>Document</title>
+</head>
+<body>
+            <header class="contenedorInicio">
+        <p class="usuario">
+            <a href="InicioSesion.html">
+            <span class="material-symbols-outlined iconoCuenta" title="Cerrar Sesion">account_circle</span>
+            </a>
+        </p>
+     <nav>
+        <p class="avisoCategoria">Empleado</p>
+        <a href="Chorifly(EMPLEADO).html">
+    <img class="logo" src="../ImagenesChorifly/pngegg (1).png ">
+        </a>
+        <div class="menuEleccion">
+            
+            <a class="temp" href="Servicios(EMPLEADO).html">SERVICIOS</a>
+            <a class="temp" href="Reservas(EMPLEADO).html">MIS RESERVAS</a>
+            <a class="temp" href="Ofertas(EMPLEADO).html">OFERTAS</a>
+            <a class="temp a4" href="SeccionEmpleadosVuelos.html">CREAR VUELOS</a>
+            
+
+        </div>
+     </nav>
+    </header>
+
+    
+   
+<section class="centro">
+    <div class="seccionReservas">
+        <h1>Gestión de vuelos</h1>
+
+        <form id="formularioVuelo">
+            <input type="hidden" id="idVuelo">
+
+           <div class="camposVuelo">
+    <select id="avion" required>
+    <option value="">Seleccionar avión...</option>
+    <option value="AV-A320-01">Airbus A320neo - 01</option>
+    <option value="AV-A320-02">Airbus A320neo - 02</option>
+    <option value="AV-B737-01">Boeing 737 MAX 8 - 01</option>
+    <option value="AV-B737-02">Boeing 737 MAX 8 - 02</option>
+</select>
+
+    <div>
+        <label for="origen">ID aeropuerto de origen</label>
+        <input type="number" id="origen" min="1"
+               placeholder="Ej: 3" required>
+    </div>
+
+    <div>
+        <label for="destino">ID aeropuerto de destino</label>
+        <input type="number" id="destino" min="1"
+               placeholder="Ej: 5" required>
+    </div>
+
+    <div>
+        <label for="salida">Fecha y hora de salida</label>
+        <input type="datetime-local" id="salida" required>
+    </div>
+
+    <div>
+        <label for="llegada">Fecha y hora de llegada</label>
+        <input type="datetime-local" id="llegada" required>
+    </div>
+
+    <div>
+        <label for="estado">Estado</label>
+        <select id="estado" required>
+            <option value="Programado">Programado</option>
+            <option value="A Tiempo">A Tiempo</option>
+            <option value="Atrasado">Atrasado</option>
+            <option value="Volando">Volando</option>
+            <option value="Completado">Completado</option>
+            <option value="Cancelado">Cancelado</option>
+            <option value="Choco">Choco</option>
+            <option value="Exploto">Exploto</option>
+            <option value="Perdido">Perdido</option>
+        </select>
+    </div>
+</div>
+
+            <div class="botonesVuelo">
+                <button type="submit" id="guardarVuelo">Crear vuelo</button>
+                <button type="button" id="cancelarEdicion">Limpiar</button>
+            </div>
+        </form>
+
+        <h2>Vuelos registrados</h2>
+
+<div class="busquedaVuelo">
+    <input type="number" id="buscarIdVuelo"
+           min="1" placeholder="Buscar vuelo por ID...">
+    <button type="button" id="botonBuscarVuelo">Buscar</button>
+    <button type="button" id="mostrarTodosVuelos">Mostrar todos</button>
+</div>
+
+        <div class="tablaVuelos">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Avión</th>
+                        <th>Origen</th>
+                        <th>Destino</th>
+                        <th>Salida</th>
+                        <th>Llegada</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="listaVuelos">
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+<script src="../JS/crearVuelo.js"></script>
+</body>
+</html>

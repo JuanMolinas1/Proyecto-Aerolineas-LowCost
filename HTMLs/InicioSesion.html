@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../CCSs/estilosInicioSesion.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+
+    <title>Iniciar Sesión - Chorifly</title>
+</head>
+
+<body>
+
+    <div class="botonVolver">
+        <a href="Chorifly.html">
+            <span class="material-symbols-outlined iconoVolver">arrow_back</span>
+        </a>
+    </div>
+
+    <div class="caja1">
+        <div class="crearUsario">
+
+            <p class="titulo">Iniciar Sesión</p>
+
+            <p>
+                <input id="nombreUsuario" class="nombreUsuario"
+                       type="text" placeholder="Nombre de usuario">
+            </p>
+
+            <p>
+                <input id="contraUsuario" class="contraUsuario"
+                       type="password" placeholder="Contraseña">
+            </p>
+
+            <p id="mensaje"></p>
+
+            <p>
+                <a href="Registrarse.html" class="linkRegistro">
+                    Si no tiene una cuenta registrada haga click en este texto
+                </a>
+            </p>
+
+            <button id="IniciarSesion" type="button">
+                Iniciar Sesión
+            </button>
+
+        </div>
+    </div>
+
+    <script src="../JS/inicioSesion.js"></script>
+
+</body>
+</html>

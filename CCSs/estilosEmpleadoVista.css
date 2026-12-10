@@ -1,0 +1,269 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+body{
+    height: 3000px;
+    background-color: rgb(200, 215, 232);
+    margin-top: 150px;
+}
+.nubesFondo {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 0;
+    pointer-events: none;
+        margin-bottom: 300px;
+}
+.contenedorInicio {
+    display: flex;
+    background-color: aliceblue;
+    height: 100px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.avisoCategoria{
+   
+    position: absolute;
+    background-color: rgb(255, 191, 52);
+    left: 100px;
+    font-size: 30px;
+    border-radius: 10px;
+    width: 190px;
+    text-align: center;
+    font-family:fantasy;
+    font-weight: 100;
+    letter-spacing: 3px;
+}
+nav {
+    display: flex;
+    width: 1100px;
+    margin: auto;
+    margin-top: 15px;
+    height: 70px;
+    
+    align-items: center;
+    justify-content: space-between;
+}
+nav a {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    display: inline-block;
+    padding: 5px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+.logo{
+    height: 60px;
+    width: 60px;
+   
+}
+nav .temp:hover {
+    color: white;
+    background-color: rgb(134, 134, 134);
+}
+.temp{
+    color: rgb(85, 85, 85);
+}
+.menuEleccion {
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: row;
+    flex: 1;
+}
+.publi {
+    display: block;
+    margin: 20px auto;
+    width: 800px;
+    height: auto;
+    border-radius: 9px;
+}
+
+.ventanaCarrusel {
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    overflow: visible;
+}
+
+.carrusel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.diapositiva {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.diapositiva.activa {
+    display: block;
+}
+
+.diapositiva > img:first-child {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
+}
+
+.diapositiva .avion3D {
+    position: absolute;
+    width: 90%;
+    height: auto;
+    top: 15%;
+    left: 30%;
+}
+.img1{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.img2{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.img3{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.seccionOfertas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 140px auto 40px;
+    width: 1100px;
+    z-index: 100;
+}
+
+.textoOfertas {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.textoOfertas h1 {
+        position: absolute;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 55px;
+    color: #183b63;
+    margin: 0;
+    z-index: 100;
+}
+
+.textoOfertas p {
+        position: absolute;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    color: #315b84;
+    margin-top: 90px;
+    left: 151px;
+}
+
+.vuelos{
+    height: 620px;
+    margin-top: 70px;
+    border-radius: 15px;
+    background-color: #FFFDE0;
+    border: 5px solid ;
+    border-color: #FFE1D6;
+    z-index: 100;
+    
+}
+
+.iconoCuenta{
+    font-size: 40px !important;
+}
+.usuario {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    margin: 0;
+    align-items: center;
+}
+.usuario .iconoCuenta{
+    color: black;
+}
+.selectorAeropuerto{
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
+    height: 30px;
+}
+.abc{
+    display: flex;
+    width: 500px;
+    margin-left: 10px;
+    gap: 5px;
+}
+
+.abb{
+    display: flex;
+    width: 500px;
+    margin-left: 10px;
+    margin-top: 30px;
+    gap: 5px;
+}
+.buscar{
+    margin-left: 10px;
+    margin-top: 30px;
+    width: 180px;
+    height: 40px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    background-color: rgb(79, 97, 202);
+}
+table {
+    border-collapse: collapse;
+    width: 350px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: white;
+    border: 3px solid;
+    border-radius: 2px ;
+}
+th {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+td {
+    border: 1px solid #ccc;
+    padding: 0; 
+}
+
+.dia-btn {
+    background: none;
+    border: none;
+    width: 100%;
+    height: 100%;
+    padding: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dia-btn:hover:not(:empty) {
+    background-color: #e0e0e0;
+}
+
+.dia-btn.seleccionado {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+}

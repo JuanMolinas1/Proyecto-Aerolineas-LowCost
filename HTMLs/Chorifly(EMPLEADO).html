@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CCSs/estilosEmpleadoVista.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <title>Chorifly!</title>
+</head>
+<body>
+    <img class="nubesFondo" src="../ImagenesChorifly/Banco de nubes blancas sobre fondo transparente.png" alt="">
+   
+    <header class="contenedorInicio">
+        <p class="usuario">
+            <a href="InicioSesion.html">
+            <span class="material-symbols-outlined iconoCuenta" title="Cerrar Sesion">account_circle</span>
+            </a>
+        </p>
+     <nav>
+        <p class="avisoCategoria">Empleado</p>
+        <a href="Chorifly(EMPLEADO).html">
+    <img class="logo" src="../ImagenesChorifly/pngegg (1).png ">
+        </a>
+        
+
+        <div class="menuEleccion">
+           
+            <a class="temp" href="Servicios(EMPLEADO).html">SERVICIOS</a>
+            <a class="temp" href="Reservas(EMPLEADO).html">MIS RESERVAS</a>
+            <a class="temp" href="Ofertas(EMPLEADO).html">OFERTAS</a>
+            <a class="temp" href="SeccionEmpleadosVuelos.html">CREAR VUELOS</a>
+            <a class="temp" href="Alojamientos(EMPLEADO).html">alojamientos</a>
+             <a class="temp" href="AlquilerAutos(EMPLEADO).html">ALQUILERAUTOS</a>
+             <a class="temp" href="OrlandoResort(EMPLEADO).html">ORLANDORESORT</a>
+
+
+
+         </div>
+     </nav>
+    </header>
+
+    
+    
+<div class="seccionOfertas">
+
+    <div class="textoOfertas">
+        <h1>OFERTAS!</h1>
+        <p>Date ese viaje que vos y tu familia se merecen</p>
+    </div>    
+ <div class="ventanaCarrusel">
+    <div class="carrusel">
+        <a href="Ofertas.html">
+         <div class="diapositiva activa">
+             <img  class="img1" src="../ImagenesChorifly/pexels-andromeda99-18329646.jpg" alt="Oferta 1">
+         </div>
+        </a>
+        <a href="Ofertas.html">
+         <div class="diapositiva">
+             <img  class="img2" src="../ImagenesChorifly/variosDestinos.png" alt="Oferta 2">
+         </div>
+        </a>
+        <a href="Ofertas.html">
+         <div class="diapositiva">
+             <img class="img3" src="../ImagenesChorifly/imagennubes.png" alt="Nubes">
+             <img class="avion3D" src="../ImagenesChorifly/pngegg (2).png" alt="Avión">
+         </div>
+        </a>
+
+    </div>
+ </div>
+ </div>  
+    
+    
+    
+    
+    
+    <div class="vuelos">
+        <p class="abc" style="font-family: 'Montserrat', sans-serif;";> <span class="material-symbols-outlined iconoAvion">flight_takeoff</span>Seleccione el aerpuerto de origen</p>
+        <select class="selectorAeropuerto" id="origen">
+        <option value="" selected disabled>Seleccionar aeropuerto...</option>
+         <option value="BRA">Aeropuerto Internacional do Macaquinho - Brasil (BRA) </option>
+         <option value="BRA1">Aeropuerto Internacional de Aura - Brasil (BRA)</option>
+         <option value="MEX">Aeropuerto Internacional Charlie Kirk - Mexico (MEX)</option>
+         <option value="MEX">Aeropuerto Internacional 67 - Mexico (MEX)</option>
+         <option value="ARG">Aeropuerto Internacional Quiero Queque - Argentina (ARG)</option>
+         <option value="CHL">Aeropuerto Internacional Quiero Pico - Chile (CHL)</option>
+         <option value="COL">Aeropuerto Internacional Pablo Escobar - Colombia (COL)</option>
+         <option value="PER">Aeropuerto Internacional Faraón - Peru (PER)</option>
+        </select>
+         
+        <p class="abb" style="font-family: 'Montserrat', sans-serif;";> <span class="material-symbols-outlined iconoAvion">flight_land</span>Seleccione el aerpuerto de destino</p>
+        <select class="selectorAeropuerto" id="destino">
+         <option value="" selected disabled>Seleccionar aeropuerto...</option>
+         <option value="BRA">Aeropuerto Internacional do Macaquinho - Brasil (BRA) </option>
+         <option value="BRA1">Aeropuerto Internacional de Aura - Brasil (BRA)</option>
+         <option value="MEX">Aeropuerto Internacional Charlie Kirk - Mexico (MEX)</option>
+         <option value="MEX1">Aeropuerto Internacional 67 - Mexico (MEX)</option>
+         <option value="ARG">Aeropuerto Internacional Quiero Queque - Argentina (ARG)</option>
+         <option value="CHL">Aeropuerto Internacional Quiero Pico - Chile (CHL)</option>
+         <option value="COL">Aeropuerto Internacional Pablo Escobar - Colombia (COL)</option>
+         <option value="PER">Aeropuerto Internacional Faraón - Peru (PER)</option>
+        </select>
+        <button id="buscarVuelos" class="buscar">Buscar Vuelos</button>
+      
+        <table>
+            <caption><strong>Octubre 2026</strong></caption>
+            <thead>
+                <tr>
+                    <th>Lu</th><th>Ma</th><th>Mi</th><th>Ju</th><th>Vi</th><th>Sá</th><th>Do</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td></td><td></td><td></td>
+                    <td><button class="dia-btn">1</button></td>
+                    <td><button class="dia-btn">2</button></td>
+                    <td><button class="dia-btn">3</button></td>
+                    <td><button class="dia-btn">4</button></td>
+                </tr>
+                <tr>
+                    <td><button class="dia-btn">5</button></td>
+                    <td><button class="dia-btn">6</button></td>
+                    <td><button class="dia-btn">7</button></td>
+                    <td><button class="dia-btn">8</button></td>
+                    <td><button class="dia-btn">9</button></td>
+                    <td><button class="dia-btn">10</button></td>
+                    <td><button class="dia-btn">11</button></td>
+                </tr>
+                <tr>
+                    <td><button class="dia-btn">12</button></td>
+                    <td><button class="dia-btn">13</button></td>
+                    <td><button class="dia-btn">14</button></td>
+                    <td><button class="dia-btn">15</button></td>
+                    <td><button class="dia-btn">16</button></td>
+                    <td><button class="dia-btn">17</button></td>
+                    <td><button class="dia-btn">18</button></td>
+                </tr>
+                <tr>
+                    <td><button class="dia-btn">19</button></td>
+                    <td><button class="dia-btn">20</button></td>
+                    <td><button class="dia-btn">21</button></td>
+                    <td><button class="dia-btn">22</button></td>
+                    <td><button class="dia-btn">23</button></td>
+                    <td><button class="dia-btn">24</button></td>
+                    <td><button class="dia-btn">25</button></td>
+                </tr>
+                <tr>
+                    <td><button class="dia-btn">26</button></td>
+                    <td><button class="dia-btn">27</button></td>
+                    <td><button class="dia-btn">28</button></td>
+                    <td><button class="dia-btn">29</button></td>
+                    <td><button class="dia-btn">30</button></td>
+                    <td><button class="dia-btn">31</button></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    
+    </div>
+  <script>
+    
+    
+const diapositivas = document.querySelectorAll(".diapositiva");
+let indiceActual = 0;
+
+setInterval(function() {
+    diapositivas[indiceActual].classList.remove("activa");
+
+    indiceActual++;
+
+    if (indiceActual === diapositivas.length) {
+        indiceActual = 0;
+    }
+
+    diapositivas[indiceActual].classList.add("activa");
+}, 7000);
+
+    
+    
+    
+    const origen = document.getElementById("origen");
+    const destino = document.getElementById("destino");
+    const boton = document.getElementById("buscarVuelos");
+
+    let aeropuertos = ["BRA1", "BRA2", "MEX1", "MEX2", "ARG1", "CHL1", "COL1", "PER1"];
+    let vuelos = [
+    ["BRA", "BRA1"],
+    ["BRA", "MEX"],
+    ["BRA", "MEX1"],
+    ["BRA", "ARG"],
+    ["BRA", "CHL"],
+    ["BRA", "COL"],
+    ["BRA", "PER"],
+
+    ["BRA1", "BRA"],
+    ["BRA1", "MEX"],
+    ["BRA1", "MEX1"],
+    ["BRA1", "ARG"],
+    ["BRA1", "CHL"],
+    ["BRA1", "COL"],
+    ["BRA1", "PER"],
+
+    ["MEX", "BRA"],
+    ["MEX", "BRA1"],
+    ["MEX", "MEX1"],
+    ["MEX", "ARG"],
+    ["MEX", "CHL"],
+    ["MEX", "COL"],
+    ["MEX", "PER"],
+
+    ["MEX1", "BRA"],
+    ["MEX1", "BRA1"],
+    ["MEX1", "MEX"],
+    ["MEX1", "ARG"],
+    ["MEX1", "CHL"],
+    ["MEX1", "COL"],
+    ["MEX1", "PER"],
+
+    ["ARG", "BRA"],
+    ["ARG", "BRA1"],
+    ["ARG", "MEX"],
+    ["ARG", "MEX1"],
+    ["ARG", "CHL"],
+    ["ARG", "COL"],
+    ["ARG", "PER"],
+
+    ["CHL", "BRA"],
+    ["CHL", "BRA1"],
+    ["CHL", "MEX"],
+    ["CHL", "MEX1"],
+    ["CHL", "ARG"],
+    ["CHL", "COL"],
+    ["CHL", "PER"],
+
+    ["COL", "BRA"],
+    ["COL", "BRA1"],
+    ["COL", "MEX"],
+    ["COL", "MEX1"],
+    ["COL", "ARG"],
+    ["COL", "CHL"],
+    ["COL", "PER"],
+
+    ["PER", "BRA"],
+    ["PER", "BRA1"],
+    ["PER", "MEX"],
+    ["PER", "MEX1"],
+    ["PER", "ARG"],
+    ["PER", "CHL"],
+    ["PER", "COL"]
+];
+
+
+
+boton.addEventListener("click", function() {
+
+    let valorOrigen = origen.value;
+    let valorDestino = destino.value;
+
+    let encontrado = false;
+
+    for (let i = 0; i < vuelos.length; i++) {
+
+        if (vuelos[i][0] === valorOrigen &&
+            vuelos[i][1] === valorDestino) {
+
+            encontrado = true;
+            break;
+        }
+    }
+
+    if (encontrado) {
+        alert("Vuelo encontrado");
+    } else {
+        alert("No se encontró ningún vuelo");
+    }
+
+});
+ 
+ // Seleccionamos todos los botones de los días
+ const botones = document.querySelectorAll('.dia-btn');
+
+botones.forEach(boton => {
+    boton.addEventListener('click', () => {
+        // Si el botón está vacío (celdas sin día), no hace nada
+        if (boton.textContent === "") return;
+
+        // Opción A: Desmarcar el día anterior si solo quieres permitir una selección
+        document.querySelector('.dia-btn.seleccionado')?.classList.remove('seleccionado');
+
+        // Marcar el día actual como seleccionado
+        boton.classList.add('seleccionado');
+        
+        // Mostrar en consola el día elegido (puedes guardarlo en una variable)
+        console.log("Día seleccionado: " + boton.textContent);
+    });
+});
+</script>
+</body>
+</html>
+

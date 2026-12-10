@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CCSs/estilos.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <title>Chorifly!</title>
+</head>
+<body>
+    <img class="nubesFondo" src="../ImagenesChorifly/Banco de nubes blancas sobre fondo transparente.png" alt="">
+
+    <header class="contenedorInicio">
+        <p class="usuario">
+            <a href="InicioSesion.html">
+                <span class="material-symbols-outlined iconoCuenta" title="Iniciar sesión">account_circle</span>
+            </a>
+        </p>
+
+        <nav>
+            <a href="Chorifly.html">
+                <img class="logo" src="../ImagenesChorifly/pngegg (1).png" alt="Chorifly">
+            </a>
+
+
+            <div class="menuEleccion">
+                <a class="temp" href="Servicios.html">SERVICIOS</a>
+                <a class="temp" href="Rservas.html">MIS RESERVAS</a>
+                <a class="temp" href="Ofertas.html">OFERTAS</a>
+                <a class="temp" href="Alojamientos.html">ALOJAMIENTOS</a>
+                <a class="temp" href="AlquilerAutos.html">ALQUILERAUTOS</a>
+                <a class="temp" href="OrlandoResort.html">ORLANDORESORT</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <div class="seccionOfertas">
+        <div class="textoOfertas">
+            <h1>OFERTAS!</h1>
+            <p>Date ese viaje que vos y tu familia se merecen</p>
+        </div>
+
+        <div class="ventanaCarrusel">
+            <div class="carrusel">
+                <a href="Ofertas.html">
+                    <div class="diapositiva activa">
+                        <img class="img1" src="../ImagenesChorifly/pexels-andromeda99-18329646.jpg" alt="Oferta 1">
+                    </div>
+                </a>
+
+                <a href="Ofertas.html">
+                    <div class="diapositiva">
+                        <img class="img2" src="../ImagenesChorifly/variosDestinos.png" alt="Oferta 2">
+                    </div>
+                </a>
+
+                <a href="Ofertas.html">
+                    <div class="diapositiva">
+                        <img class="img3" src="../ImagenesChorifly/imagennubes.png" alt="Nubes">
+                        <img class="avion3D" src="../ImagenesChorifly/pngegg (2).png" alt="Avión">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="vuelos">
+        <div class="encabezadoVuelos">
+            <span class="material-symbols-outlined">flight_takeoff</span>
+            <h1>BUSCÁ TU PRÓXIMO VUELO</h1>
+            <p>Elegí tu origen, destino y fecha para comenzar tu viaje.</p>
+        </div>
+
+        <div class="contenidoVuelos">
+            <div class="seleccionVuelos">
+                <div class="campoVuelo">
+                    <label for="origen">
+                        <span class="material-symbols-outlined">flight_takeoff</span>
+                        Aeropuerto de origen
+                    </label>
+
+                    <select class="selectorAeropuerto" id="origen">
+                        <option value="" selected disabled>Seleccionar aeropuerto...</option>
+                        <option value="BRA">Aeropuerto Internacional do Macaquinho - Brasil (BRA)</option>
+                        <option value="BRA1">Aeropuerto Internacional de Aura - Brasil (BRA1)</option>
+                        <option value="MEX">Aeropuerto Internacional Charlie Kirk - México (MEX)</option>
+                        <option value="MEX1">Aeropuerto Internacional 67 - México (MEX1)</option>
+                        <option value="ARG">Aeropuerto Internacional Quiero Queque - Argentina (ARG)</option>
+                        <option value="CHL">Aeropuerto Internacional Quiero Pico - Chile (CHL)</option>
+                        <option value="COL">Aeropuerto Internacional Pablo Escobar - Colombia (COL)</option>
+                        <option value="PER">Aeropuerto Internacional Faraón - Perú (PER)</option>
+                    </select>
+                </div>
+
+                <div class="campoVuelo">
+                    <label for="destino">
+                        <span class="material-symbols-outlined">flight_land</span>
+                        Aeropuerto de destino
+                    </label>
+
+                    <select class="selectorAeropuerto" id="destino">
+                        <option value="" selected disabled>Seleccionar aeropuerto...</option>
+                        <option value="BRA">Aeropuerto Internacional do Macaquinho - Brasil (BRA)</option>
+                        <option value="BRA1">Aeropuerto Internacional de Aura - Brasil (BRA1)</option>
+                        <option value="MEX">Aeropuerto Internacional Charlie Kirk - México (MEX)</option>
+                        <option value="MEX1">Aeropuerto Internacional 67 - México (MEX1)</option>
+                        <option value="ARG">Aeropuerto Internacional Quiero Queque - Argentina (ARG)</option>
+                        <option value="CHL">Aeropuerto Internacional Quiero Pico - Chile (CHL)</option>
+                        <option value="COL">Aeropuerto Internacional Pablo Escobar - Colombia (COL)</option>
+                        <option value="PER">Aeropuerto Internacional Faraón - Perú (PER)</option>
+                    </select>
+                </div>
+
+                <button id="buscarVuelos" class="buscar">
+                    <span class="material-symbols-outlined">search</span>
+                    Buscar vuelos
+                </button>
+            </div>
+
+            <div class="calendarioVuelos">
+                <h2>
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    Octubre 2026
+                </h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Lu</th><th>Ma</th><th>Mi</th><th>Ju</th>
+                            <th>Vi</th><th>Sá</th><th>Do</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td></td><td></td><td></td>
+                            <td><button class="dia-btn">1</button></td>
+                            <td><button class="dia-btn">2</button></td>
+                            <td><button class="dia-btn">3</button></td>
+                            <td><button class="dia-btn">4</button></td>
+                        </tr>
+                        <tr>
+                            <td><button class="dia-btn">5</button></td>
+                            <td><button class="dia-btn">6</button></td>
+                            <td><button class="dia-btn">7</button></td>
+                            <td><button class="dia-btn">8</button></td>
+                            <td><button class="dia-btn">9</button></td>
+                            <td><button class="dia-btn">10</button></td>
+                            <td><button class="dia-btn">11</button></td>
+                        </tr>
+                        <tr>
+                            <td><button class="dia-btn">12</button></td>
+                            <td><button class="dia-btn">13</button></td>
+                            <td><button class="dia-btn">14</button></td>
+                            <td><button class="dia-btn">15</button></td>
+                            <td><button class="dia-btn">16</button></td>
+                            <td><button class="dia-btn">17</button></td>
+                            <td><button class="dia-btn">18</button></td>
+                        </tr>
+                        <tr>
+                            <td><button class="dia-btn">19</button></td>
+                            <td><button class="dia-btn">20</button></td>
+                            <td><button class="dia-btn">21</button></td>
+                            <td><button class="dia-btn">22</button></td>
+                            <td><button class="dia-btn">23</button></td>
+                            <td><button class="dia-btn">24</button></td>
+                            <td><button class="dia-btn">25</button></td>
+                        </tr>
+                        <tr>
+                            <td><button class="dia-btn">26</button></td>
+                            <td><button class="dia-btn">27</button></td>
+                            <td><button class="dia-btn">28</button></td>
+                            <td><button class="dia-btn">29</button></td>
+                            <td><button class="dia-btn">30</button></td>
+                            <td><button class="dia-btn">31</button></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="resultadosVuelos"></div>
+
+        <div class="seccionCompra">
+            <div class="encabezadoCompra">
+                <span class="material-symbols-outlined">confirmation_number</span>
+                <h1>COMPLETÁ TU BOLETO</h1>
+                <p>Unos últimos detalles y tu próximo viaje estará más cerca.</p>
+            </div>
+
+            <div class="contenidoCompra">
+                <div class="tarjetaCompra">
+                    <h2>
+                        <span class="material-symbols-outlined">person</span>
+                        Datos del pasajero
+                    </h2>
+
+                    <div class="camposCompra">
+                        <div class="campoCompra">
+                            <label for="nombrePasajero">Nombre</label>
+                            <input type="text" id="nombrePasajero" placeholder="Tu nombre">
+                        </div>
+
+                        <div class="campoCompra">
+                            <label for="apellidoPasajero">Apellido</label>
+                            <input type="text" id="apellidoPasajero" placeholder="Tu apellido">
+                        </div>
+
+                        <div class="campoCompra">
+                            <label for="documentoPasajero">Documento</label>
+                            <input type="text" id="documentoPasajero" placeholder="Número de documento">
+                        </div>
+
+                        <div class="campoCompra">
+                            <label for="correoPasajero">Correo electrónico</label>
+                            <input type="email" id="correoPasajero" placeholder="ejemplo@correo.com">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjetaCompra">
+                    <h2>
+                        <span class="material-symbols-outlined">event_seat</span>
+                        Selección de asiento
+                    </h2>
+
+                    <p class="descripcionCompra">Elegí el asiento en el que querés viajar.</p>
+
+                    <div class="mapaAsientos">
+                        <div class="tituloAvion">
+                            <span class="material-symbols-outlined">airline_seat_recline_normal</span>
+                            <h3>Seleccioná tu asiento</h3>
+                            <p>Elegí dónde querés viajar.</p>
+                        </div>
+
+                        <div class="referenciasAsientos">
+                            <span><i class="disponible"></i> Disponible</span>
+                            <span><i class="ocupado"></i> Ocupado</span>
+                            <span><i class="elegido"></i> Seleccionado</span>
+                        </div>
+
+                        <div class="encabezadoAsientos">
+                            <span></span>
+                            <span>A</span><span>B</span><span>C</span>
+                            <span></span>
+                            <span>D</span><span>E</span><span>F</span>
+                        </div>
+
+                        <div id="distribucionAsientos"></div>
+
+                        <p class="asientoElegido">
+                            Asiento seleccionado:
+                            <strong id="asientoSeleccionado">Ninguno</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tarjetaCompra serviciosCompra">
+                    <h2>
+                        <span class="material-symbols-outlined">luggage</span>
+                        Servicios adicionales
+                    </h2>
+
+                    <p class="descripcionCompra">
+                        ¡Personalizá tu experiencia y disfrutá de beneficios exclusivos durante tu viaje!
+                    </p>
+
+                    <a href="Servicios.html" class="botonServicios">
+                        <span class="material-symbols-outlined">explore</span>
+                        Conocer servicios
+                    </a>
+                </div>
+
+                <div class="resumenCompra">
+                    <div>
+                        <span class="material-symbols-outlined">receipt_long</span>
+                        <h2>Resumen de compra</h2>
+                    </div>
+
+                    <p>Vuelo seleccionado: <strong id="vueloResumen">Pendiente</strong></p>
+                    <p>Precio del vuelo: <strong id="precioVueloResumen">$0</strong></p>
+                    <p>Servicios adicionales: <strong id="serviciosResumen">$0</strong></p>
+
+                    <div class="totalCompra">
+                        <span>Total</span>
+                        <strong id="totalCompra">$0</strong>
+                    </div>
+
+                    <button id="confirmarCompra">
+                        <span class="material-symbols-outlined">confirmation_number</span>
+                        Confirmar boleto
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    const diapositivas = document.querySelectorAll(".diapositiva");
+    let indiceActual = 0;
+
+    if (diapositivas.length > 0) {
+        setInterval(function() {
+            diapositivas[indiceActual].classList.remove("activa");
+            indiceActual = (indiceActual + 1) % diapositivas.length;
+            diapositivas[indiceActual].classList.add("activa");
+        }, 7000);
+    }
+
+    const origen = document.getElementById("origen");
+    const destino = document.getElementById("destino");
+    const botonBuscar = document.getElementById("buscarVuelos");
+    const resultadosVuelos = document.getElementById("resultadosVuelos");
+
+    const vueloResumen = document.getElementById("vueloResumen");
+    const precioVueloResumen = document.getElementById("precioVueloResumen");
+    const serviciosResumen = document.getElementById("serviciosResumen");
+    const totalCompra = document.getElementById("totalCompra");
+
+    const etiquetaAsiento = document.getElementById("asientoSeleccionado");
+    const distribucion = document.getElementById("distribucionAsientos");
+
+    const precioBase = 40000;
+
+    let vueloSeleccionado = null;
+    let asientoActual = null;
+
+    const aeropuertos = {
+        "BRA": 1,
+        "BRA1": 2,
+        "MEX": 3,
+        "MEX1": 4,
+        "ARG": 5,
+        "CHL": 6,
+        "COL": 7,
+        "PER": 8
+    };
+
+    function actualizarResumen() {
+        const servicios = 0;
+        const total = precioBase + servicios;
+
+        precioVueloResumen.textContent =
+            "$" + precioBase.toLocaleString("es-AR");
+
+        serviciosResumen.textContent =
+            "$" + servicios.toLocaleString("es-AR");
+
+        totalCompra.textContent =
+            "$" + total.toLocaleString("es-AR");
+    }
+
+    function limpiarAsientos() {
+        distribucion.innerHTML = "";
+        asientoActual = null;
+        etiquetaAsiento.textContent = "Ninguno";
+    }
+
+    function limpiarCompra() {
+        vueloSeleccionado = null;
+
+        vueloResumen.textContent = "Pendiente";
+        precioVueloResumen.textContent = "$0";
+        serviciosResumen.textContent = "$0";
+        totalCompra.textContent = "$0";
+
+        limpiarAsientos();
+
+        document.querySelectorAll(".resultadoVuelo").forEach(tarjeta => {
+            tarjeta.classList.remove("vueloElegido");
+        });
+    }
+
+    async function cargarAsientos(idVuelo) {
+        console.log("SE EJECUTÓ cargarAsientos. ID:", idVuelo);
+        limpiarAsientos();
+
+        distribucion.textContent = "Cargando asientos...";
+
+        try {
+            const respuesta = await fetch(
+                "/listarAsientos?idVuelo=" + encodeURIComponent(idVuelo)
+            );
+
+            const texto = await respuesta.text();
+
+            if (!respuesta.ok) {
+                throw new Error(texto || "No se pudieron consultar los asientos.");
+            }
+
+            const asientos = JSON.parse(texto);
+
+            distribucion.innerHTML = "";
+
+            if (!Array.isArray(asientos) || asientos.length === 0) {
+                distribucion.textContent =
+                    "Este avión no tiene asientos registrados.";
+                return;
+            }
+
+          const filas = {};
+
+asientos.forEach(asiento => {
+    const coincidencia = String(asiento.codigo).match(/^(\d+)([A-F])$/);
+
+    if (!coincidencia) {
+        console.log("Código de asiento no válido:", asiento.codigo);
+        return;
+    }
+
+    const numeroFila = coincidencia[1];
+
+    if (!filas[numeroFila]) {
+        filas[numeroFila] = [];
+    }
+
+    filas[numeroFila].push(asiento);
+});
+           
+const numerosFilas = Object.keys(filas)
+    .sort((a, b) => Number(a) - Number(b));
+
+numerosFilas.forEach(numeroFila => {
+    const contenedorFila = document.createElement("div");
+    contenedorFila.className = "filaAsientos";
+
+    const numero = document.createElement("span");
+    numero.className = "numeroFila";
+    numero.textContent = numeroFila;
+
+    contenedorFila.appendChild(numero);
+
+    const letras = ["A", "B", "C", "D", "E", "F"];
+
+    letras.forEach(letra => {
+        if (letra === "D") {
+            const pasillo = document.createElement("span");
+            contenedorFila.appendChild(pasillo);
+        }
+
+       const asientoEncontrado = (filas[numeroFila] || []).find(
+    asiento => String(asiento.codigo).endsWith(letra)
+);
+
+        if (!asientoEncontrado) {
+            const espacio = document.createElement("span");
+            contenedorFila.appendChild(espacio);
+            return;
+        }
+
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.className = "asiento";
+        boton.dataset.codigo = asientoEncontrado.codigo;
+        boton.title = "Asiento " + asientoEncontrado.codigo;
+
+        if (asientoEncontrado.disponible) {
+            boton.addEventListener("click", function() {
+                if (!vueloSeleccionado) {
+                    alert("Primero tenés que seleccionar un vuelo.");
+                    return;
+                }
+
+                distribucion.querySelectorAll(".asiento.seleccionado")
+                    .forEach(elemento => {
+                        elemento.classList.remove("seleccionado");
+                    });
+
+                boton.classList.add("seleccionado");
+                asientoActual = boton;
+
+                etiquetaAsiento.textContent = asientoEncontrado.codigo;
+            });
+
+        } else {
+            boton.classList.add("ocupado");
+            boton.disabled = true;
+        }
+
+        contenedorFila.appendChild(boton);
+    });
+
+    distribucion.appendChild(contenedorFila);
+});
+
+            if (distribucion.children.length === 0) {
+                distribucion.textContent =
+                    "No se encontraron asientos con códigos válidos.";
+            }
+
+        } catch (error) {
+            console.error(error);
+            distribucion.textContent =
+                "No se pudieron cargar los asientos: " + error.message;
+        }
+    }
+
+    botonBuscar.addEventListener("click", async function() {
+        const valorOrigen = origen.value;
+        const valorDestino = destino.value;
+
+        resultadosVuelos.innerHTML = "";
+        limpiarCompra();
+
+        if (!valorOrigen || !valorDestino) {
+            alert("Seleccioná un aeropuerto de origen y uno de destino.");
+            return;
+        }
+
+        if (valorOrigen === valorDestino) {
+            alert("El origen y el destino no pueden ser iguales.");
+            return;
+        }
+
+        botonBuscar.disabled = true;
+        botonBuscar.textContent = "Buscando...";
+
+        try {
+            const respuesta = await fetch("/listarVuelos");
+
+            if (!respuesta.ok) {
+                throw new Error("No se pudieron consultar los vuelos.");
+            }
+
+            const vuelos = await respuesta.json();
+
+            const idOrigen = aeropuertos[valorOrigen];
+            const idDestino = aeropuertos[valorDestino];
+
+            const encontrados = vuelos.filter(vuelo =>
+                Number(vuelo.origenId) === idOrigen &&
+                Number(vuelo.destinoId) === idDestino
+            );
+
+            if (encontrados.length === 0) {
+                resultadosVuelos.textContent =
+                    "No se encontraron vuelos para esa ruta.";
+                return;
+            }
+
+            const titulo = document.createElement("h2");
+            titulo.textContent = "Vuelos disponibles";
+            resultadosVuelos.appendChild(titulo);
+
+            encontrados.forEach(vuelo => {
+                const tarjeta = document.createElement("div");
+                tarjeta.className = "resultadoVuelo";
+
+                const ruta = document.createElement("h3");
+                ruta.textContent = vuelo.origen + " → " + vuelo.destino;
+
+                const avion = document.createElement("p");
+                avion.textContent = "Avión: " + vuelo.modelo;
+
+                const salida = document.createElement("p");
+                salida.textContent = "Salida: " + vuelo.salida;
+
+                const llegada = document.createElement("p");
+                llegada.textContent = "Llegada: " + vuelo.llegada;
+
+                const estado = document.createElement("p");
+                estado.textContent = "Estado: " + vuelo.estado;
+
+                const precio = document.createElement("p");
+                precio.textContent = "Precio: $40.000";
+
+                const seleccionar = document.createElement("button");
+                seleccionar.type = "button";
+                seleccionar.textContent = "Seleccionar vuelo";
+
+                seleccionar.addEventListener("click", async function() {
+                    document.querySelectorAll(".resultadoVuelo").forEach(elemento => {
+                        elemento.classList.remove("vueloElegido");
+                    });
+
+                    tarjeta.classList.add("vueloElegido");
+
+                    vueloSeleccionado = vuelo;
+
+                    vueloResumen.textContent =
+                        vuelo.origen + " → " + vuelo.destino +
+                        " (ID: " + vuelo.id + ")";
+
+                    actualizarResumen();
+
+                    await cargarAsientos(vuelo.id);
+                });
+
+                tarjeta.appendChild(ruta);
+                tarjeta.appendChild(avion);
+                tarjeta.appendChild(salida);
+                tarjeta.appendChild(llegada);
+                tarjeta.appendChild(estado);
+                tarjeta.appendChild(precio);
+                tarjeta.appendChild(seleccionar);
+
+                resultadosVuelos.appendChild(tarjeta);
+            });
+
+        } catch (error) {
+            console.error(error);
+            resultadosVuelos.textContent =
+                "Ocurrió un error al buscar los vuelos: " + error.message;
+        } finally {
+            botonBuscar.disabled = false;
+            botonBuscar.innerHTML =
+                '<span class="material-symbols-outlined">search</span> Buscar vuelos';
+        }
+    });
+
+    document.querySelectorAll(".dia-btn").forEach(boton => {
+        boton.addEventListener("click", function() {
+            document.querySelector(".dia-btn.seleccionado")
+                ?.classList.remove("seleccionado");
+
+            boton.classList.add("seleccionado");
+        });
+    });
+
+    document.getElementById("confirmarCompra")
+        .addEventListener("click", async function() {
+
+            if (!vueloSeleccionado) {
+                alert("Primero tenés que seleccionar un vuelo.");
+                return;
+            }
+
+            if (!asientoActual) {
+                alert("Seleccioná un asiento antes de continuar.");
+                return;
+            }
+
+            const nombre =
+                document.getElementById("nombrePasajero").value.trim();
+
+            const apellido =
+                document.getElementById("apellidoPasajero").value.trim();
+
+            const documento =
+                document.getElementById("documentoPasajero").value.trim();
+
+            const correo =
+                document.getElementById("correoPasajero").value.trim();
+
+            if (!nombre || !apellido || !documento || !correo) {
+                alert("Completá todos los datos del pasajero.");
+                return;
+            }
+
+            const datos = new URLSearchParams();
+
+            datos.append("vueloId", vueloSeleccionado.id);
+            datos.append("asiento", asientoActual.dataset.codigo);
+            datos.append("nombre", nombre);
+            datos.append("apellido", apellido);
+            datos.append("documento", documento);
+            datos.append("correo", correo);
+            datos.append("servicios", "");
+
+            const botonCompra =
+                document.getElementById("confirmarCompra");
+
+            botonCompra.disabled = true;
+            botonCompra.textContent = "Procesando...";
+
+            try {
+                const respuesta = await fetch("/comprarBoleto", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    body: datos.toString()
+                });
+
+                const texto = await respuesta.text();
+
+                let resultado;
+
+                try {
+                    resultado = JSON.parse(texto);
+                } catch {
+                    resultado = { mensaje: texto };
+                }
+
+                if (!respuesta.ok) {
+                    throw new Error(
+                        resultado.mensaje || "No se pudo realizar la compra."
+                    );
+                }
+
+                alert(
+                    "¡Compra realizada correctamente!\n\n"
+                    + resultado.mensaje
+                    + "\nNúmero de boleto: " + resultado.idBoleto
+                );
+
+                await cargarAsientos(vueloSeleccionado.id);
+
+                document.getElementById("nombrePasajero").value = "";
+                document.getElementById("apellidoPasajero").value = "";
+                document.getElementById("documentoPasajero").value = "";
+                document.getElementById("correoPasajero").value = "";
+
+            } catch (error) {
+                console.error(error);
+                alert("No se pudo completar la compra: " + error.message);
+            } finally {
+                botonCompra.disabled = false;
+                botonCompra.innerHTML =
+                    '<span class="material-symbols-outlined">confirmation_number</span> Confirmar boleto';
+            }
+        });
+        async function cargarCorreoSesion() {
+    const campoCorreo = document.getElementById("correoPasajero");
+
+    try {
+        const respuesta = await fetch("/obtenerCorreoSesion", {
+            method: "GET",
+            credentials: "same-origin"
+        });
+
+        const datos = await respuesta.json();
+
+        if (!respuesta.ok || datos.estado !== "ok") {
+            campoCorreo.value = "";
+            campoCorreo.placeholder = "Iniciá sesión para continuar";
+            alert("No se pudo obtener el correo de tu cuenta. Iniciá sesión nuevamente.");
+            return;
+        }
+
+        campoCorreo.value = datos.correo;
+
+    } catch (error) {
+        console.error("Error al cargar el correo:", error);
+        campoCorreo.value = "";
+        campoCorreo.placeholder = "No se pudo cargar el correo";
+    }
+}
+cargarCorreoSesion();
+</script>
+</body>
+</html>

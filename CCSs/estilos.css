@@ -1,0 +1,487 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+body{
+    height: 3000px;
+    background-color: rgb(200, 215, 232);
+    margin-top: 150px;
+}
+.nubesFondo {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 0;
+    pointer-events: none;
+        margin-bottom: 300px;
+}
+.contenedorInicio {
+    display: flex;
+    background-color: aliceblue;
+    height: 100px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+nav {
+    display: flex;
+    width: 1100px;
+    margin: auto;
+    margin-top: 15px;
+    height: 70px;
+    
+    align-items: center;
+    justify-content: space-between;
+}
+nav a {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    display: inline-block;
+    padding: 5px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+.logo{
+    height: 60px;
+    width: 60px;
+    margin-left: 20px;
+}
+nav .temp:hover {
+    color: white;
+    background-color: rgb(134, 134, 134);
+}
+.temp{
+    color: rgb(85, 85, 85);
+}
+.menuEleccion {
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: row;
+    flex: 1;
+}
+.publi {
+    display: block;
+    margin: 20px auto;
+    width: 800px;
+    height: auto;
+    border-radius: 9px;
+}
+
+.ventanaCarrusel {
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    overflow: visible;
+}
+
+.carrusel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.diapositiva {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.diapositiva.activa {
+    display: block;
+}
+
+.diapositiva > img:first-child {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
+}
+
+.diapositiva .avion3D {
+    position: absolute;
+    width: 90%;
+    height: auto;
+    top: 15%;
+    left: 30%;
+}
+.img1{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.img2{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.img3{
+    border-radius: 15px;
+    box-shadow: 0px 0px 17px black;
+}
+.seccionOfertas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 140px auto 40px;
+    width: 1100px;
+    z-index: 100;
+}
+
+.textoOfertas {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.textoOfertas h1 {
+        position: absolute;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 55px;
+    color: #183b63;
+    margin: 0;
+    z-index: 100;
+}
+
+.textoOfertas p {
+        position: absolute;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    color: #315b84;
+    margin-top: 90px;
+    left: 151px;
+}
+
+
+.vuelos {
+    width: 90%;
+    min-height: 620px;
+    box-sizing: border-box;
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 18px;
+    background-color: #FFFDE0;
+    border: 5px solid #FFE1D6;
+    box-shadow: 0 5px 18px rgba(40, 65, 100, 0.12);
+    font-family: "Montserrat", sans-serif;
+}
+
+.encabezadoVuelos {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #f0dfd3;
+}
+
+.encabezadoVuelos > span {
+    font-size: 42px;
+    color: #536fae;
+}
+
+.encabezadoVuelos h1 {
+    margin: 8px 0;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 42px;
+    color: #183b63;
+}
+
+.encabezadoVuelos p {
+    margin: 0;
+    color: #526b89;
+    font-size: 13px;
+}
+
+.contenidoVuelos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: stretch;
+    margin-top: 30px;
+}
+
+.seleccionVuelos,
+.calendarioVuelos {
+    flex: 1 1 300px;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 22px;
+    background-color: #fff;
+    border: 2px solid #e8dcd2;
+    border-radius: 12px;
+}
+
+.seleccionVuelos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.vuelos .campoVuelo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vuelos .campoVuelo label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #405873;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.vuelos .campoVuelo label span {
+    color: #536fae;
+    font-size: 23px;
+}
+
+.vuelos .selectorAeropuerto {
+    box-sizing: border-box;
+    width: 100%;
+    height: 45px;
+    margin: 0;
+    padding: 8px;
+    border: 2px solid #d7dfec;
+    border-radius: 8px;
+    background-color: white;
+    color: #405873;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+}
+
+.vuelos .buscar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 45px;
+    margin: 0;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(79, 97, 202);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.vuelos .buscar:hover {
+    background-color: #4054a9;
+    transform: translateY(-2px);
+}
+
+.calendarioVuelos h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 0 15px;
+    color: #315b84;
+    font-size: 17px;
+}
+
+.calendarioVuelos h2 span {
+    color: #536fae;
+}
+
+.calendarioVuelos table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    background-color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+.calendarioVuelos th {
+    padding: 10px 4px;
+    background-color: #e9effa;
+    color: #405873;
+    border: 1px solid #d7dfec;
+    font-size: 12px;
+}
+
+.calendarioVuelos td {
+    height: 43px;
+    padding: 0;
+    border: 1px solid #e1e5ed;
+}
+
+.calendarioVuelos .dia-btn {
+    width: 100%;
+    height: 43px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #405873;
+    font-family: "Montserrat", sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.calendarioVuelos .dia-btn:hover {
+    background-color: #e9effa;
+}
+
+.calendarioVuelos .dia-btn.seleccionado {
+    background-color: #536fae;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+#resultadosVuelos {
+    margin-top: 20px;
+    color: #526b89;
+    font-size: 13px;
+}
+.botonServicios {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 65%;
+    height: 45px;
+    box-sizing: border-box;
+    margin: 20px auto 0;
+    border-radius: 8px;
+    background-color: rgb(79, 97, 202);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.botonServicios:hover {
+    background-color: #4054a9;
+    transform: translateY(-2px);
+}
+
+.mapaAsientos {
+    padding: 20px;
+    border: 2px solid #e8dcd2;
+    border-radius: 12px;
+    background-color: #f8faff;
+    overflow-x: auto;
+}
+
+.tituloAvion {
+    text-align: center;
+}
+
+.tituloAvion span {
+    color: #536fae;
+    font-size: 35px;
+}
+
+.tituloAvion h3 {
+    margin: 5px;
+    color: #315b84;
+}
+
+.tituloAvion p {
+    color: #718198;
+    font-size: 12px;
+}
+
+.referenciasAsientos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+    font-size: 11px;
+    color: #405873;
+}
+
+.referenciasAsientos span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.referenciasAsientos i {
+    width: 13px;
+    height: 13px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.disponible {
+    background-color: white;
+    border: 1px solid #9baac0;
+}
+
+.referenciasAsientos .ocupado {
+    background-color: #b8c2d1;
+}
+
+.elegido {
+    background-color: #536fae;
+}
+
+.encabezadoAsientos,
+.filaAsientos {
+    display: grid;
+    grid-template-columns: 22px repeat(3, 30px) 22px repeat(3, 30px);
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 300px;
+}
+
+.encabezadoAsientos {
+    margin-bottom: 8px;
+    color: #536fae;
+    font-size: 11px;
+    text-align: center;
+}
+
+#distribucionAsientos {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.numeroFila {
+    color: #526b89;
+    font-size: 11px;
+    text-align: center;
+}
+
+.asiento {
+    display: block;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    padding: 0;
+    border: 1px solid #9baac0;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.asiento:hover:not(:disabled) {
+    border: 2px solid #536fae;
+}
+
+.asiento.seleccionado {
+    background-color: #536fae;
+    border-color: #4054a9;
+}
+
+.asiento.ocupado,
+.asiento:disabled {
+    background-color: #b8c2d1;
+    border-color: #aab4c3;
+    cursor: not-allowed;
+}
+
