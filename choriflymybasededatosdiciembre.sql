@@ -132,18 +132,35 @@ CREATE TABLE CheckIn (
     FOREIGN KEY (vuelo_id) REFERENCES Vuelo (IDVuelo),
     FOREIGN KEY (pago_id) REFERENCES Pago (IDPago)
 );
-CREATE TABLE Alojamiento (
-    IDAlojamiento INT AUTO_INCREMENT PRIMARY KEY,
-    nombre VARCHAR(100) NOT NULL,
-    direccion VARCHAR(150) NOT NULL,
-    estrellas DECIMAL(2, 1) NOT NULL CHECK (estrellas <= 6.0),
-    precio_noche DECIMAL(10, 2) NOT NULL,
-    habitaciones_disponibles INT NOT NULL,
-    usuario_id INT NOT NULL,
-    FOREIGN KEY (usuario_id) REFERENCES Usuario (IDUsuario)
+ CREATE TABLE alojamiento (
+ IDAlojamiento INT AUTO_INCREMENT PRIMARY KEY,
+ nombre VARCHAR(100) NOT NULL,
+ direccion VARCHAR(150) NOT NULL,
+ fecha_disponible_desde DATE not null,
+ fecha_disponible_hasta DATE not null,
+ precio_estadia DECIMAL(10, 2) NOT NULL,
+ cantidad_personas INT NOT NULL,
+ cantidad_dias INT NOT NULL,
+ cantidad_de_noches int not null
+
+);
+CREATE TABLE alquilerAutos (
+ IDAlquilerAutos INT AUTO_INCREMENT PRIMARY KEY,
+ marca VARCHAR(100) NOT NULL,
+ capcidad_maxima INT NOT NULL,
+ precio_de_alquiler_por_un_dia INT NOT NULL,
+ precio_noche DECIMAL(10, 2) NOT NULL,
+ tipo_de_auto VARCHAR(8) NOT NULL
+
 );
 
 
+CREATE TABLE orlandoResort (
+ IDOrlandoResort INT AUTO_INCREMENT PRIMARY KEY,
+ nombre_de_paquete VARCHAR(17) NOT NULL,
+ informacion_del_paquete VARCHAR(100) NOT NULL,
+ precio DECIMAL(10, 2) NOT NULL
+);
 
 
 INSERT INTO Departamento (nombre, tipo) VALUES 
@@ -187,20 +204,140 @@ INSERT INTO Usuario (nombre_usuario, email, contraseña_usuario, privilegios_emp
 ('valentina_chl', 'valentina.chl@gmail.com', 'Vale123!', FALSE, 'Color favorito', 'Azul'),
 ('camilo_col', 'camilo.col@gmail.com', 'Camilo123!', FALSE, 'Comida favorita', 'Arepas');
 
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('Hotel chila Inn', ' sanmartin', 5.4, 45000.00, 15,2);
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('Hotel ladron  ', 'calle ladron', 6, 99999.9, 4,2);
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('Hotel lolditz  ', 'gobod', 2.5, 12311.1, 32,3);
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('Hotel dignidad', 'tu apenstas', 1, 10999.10, 1,4);
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('mi vidad', 'calle rick roll ', 4, 21676.9, 67,5);
-INSERT INTO Alojamiento (nombre, direccion, estrellas, precio_noche, habitaciones_disponibles,usuario_id) 
-VALUES ('maldad', 'pop ', 4.5, 67676.7, 0,6);
+INSERT INTO Alojamiento (
+    nombre,
+    direccion,
+    fecha_disponible_desde,
+    fecha_disponible_hasta,
+    precio_estadia,
+    cantidad_personas,
+    cantidad_dias,
+    cantidad_de_noches
+    
+) VALUES
+(
+    '725 Continental Hotel',
+    'Av. Roque Sáenz Peña 725, CABA',
+    '2027-01-05',
+    '2027-01-10',
+    350000.00,
+    2,
+    5,
+    4
+    
+),
+(
+    'Abasto Hotel Buenos Aires',
+    'Av. Corrientes 3190, CABA',
+    '2027-01-10',
+    '2027-01-15',
+    280000.00,
+    3,
+    5,
+    4
+    
+),
+(
+    'Alvear Palace Hotel',
+    'Av. Alvear 1891, CABA',
+    '2027-01-15',
+    '2027-01-20',
+    650000.00,
+    2,
+    5,
+    4
+    
+),
+(
+    'Claridge Hotel',
+    'Tucumán 535, CABA',
+    '2027-02-01',
+    '2027-02-06',
+    320000.00,
+    2,
+    5,
+    4
+    
+),
+(
+    'InterContinental Buenos Aires',
+    'Moreno 809, CABA',
+    '2027-03-15',
+    '2027-03-20',
+    460000.00,
+    2,
+    5,
+    4
+    
+);
+
+
+
 
 select *from alojamiento ;
+
+INSERT INTO AlquilerAutos (
+    marca,
+    capcidad_maxima,
+    precio_de_alquiler_por_un_dia,
+    precio_noche,
+    tipo_de_auto
+   
+) VALUES
+(
+    'Chevrolet Onix',
+    5,
+    22,
+    30.00,
+    'Compacto'
+    
+),
+(
+    'Toyota Corolla',
+    5,
+    43,
+    55.00,
+    'Sedán'
+    
+),
+(
+    'Volkswagen Virtus',
+    5,
+    28,
+    35.00,
+    'Sedán'
+    
+),
+(
+    'Jeep Renegade',
+    5,
+    33,
+    39.00,
+    'SUV'
+    
+);
+INSERT INTO OrlandoResort (
+    nombre_de_paquete,
+    informacion_del_paquete,
+    precio
+) VALUES
+(
+    'Orlando Clásico',
+    '7 noches de alojamiento en Orlando, hotel categoría turista y asistencia al viajero.',
+    1490.00
+),
+(
+    'Orlando Mágico',
+    '7 noches de alojamiento, hotel 3 estrellas, traslados y entradas a parques seleccionados.',
+    1990.00
+),
+(
+    'Orlando Premium',
+    '7 noches de alojamiento en hotel 5 estrellas, traslados privados y entradas a parques temáticos.',
+    2790.00
+);
+
+
 INSERT INTO Empleado (nombre_empleado, apellido_empleado, dni_empleado, telefono, sueldo, departamento_id, aeropuerto_id, usuario_id) VALUES
 ('CEOJuanMer', 'Jefe', '49112572', '1165929456', 670000.67, 1, 1, 1),
 ('Lautaro', 'del Campo', '40555444', '1123456789', 3500.00, 2, 5, 2),
